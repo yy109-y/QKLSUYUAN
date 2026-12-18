@@ -1,12 +1,19 @@
+# 依赖目录
 node_modules/
+
+# 运行时数据（链账本、商品档案等，运行时自动生成）
+backend/data/
+blockchain/data/
+
+# 密钥：AI 生成的私钥绝不能上传（启动后端时会自动重新生成）
+backend/keys/
+blockchain/keys/
+
+# 构建产物与缓存
 dist/
-build/
+.vite/
+*.log
+
+# 系统/编辑器
 .DS_Store
 Thumbs.db
-*.log
-npm-debug.log*
-.idea/
-.vscode/
-.env
-.env.*
-*.bak
